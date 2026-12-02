@@ -1,4 +1,4 @@
-# Audiobookshelf setup
+# Audiobookshelf on iPhone, iPad, CarPlay and Apple TV
 
 Morrow can connect to an Audiobookshelf server using the same address and account you use with the Audiobookshelf web interface.
 

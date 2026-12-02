@@ -12,7 +12,7 @@ You will need:
 Then one of:
 
 - A server: a working BookOrbit, Audiobookshelf, or Grimmory server (a compatible legacy Booklore server also works as the Grimmory type), the address you use from your device, and an account for it. Audiobookshelf also accepts an API key, BookOrbit a shared-account magic link, and Grimmory uses a username and password. No server yet? See [Don't have a server yet?](no-server.md)
-- Audiobook files on your iPhone or iPad: Morrow can import or link them under On This Device, no server needed. See [Listening to files on your device](on-this-device.md)
+- Audiobook files on your iPhone or iPad: Morrow can import or link them under On This Device, no server needed. See [Play your own M4B and MP3 audiobooks](on-this-device.md)
 
 ## The app at a glance
 
@@ -54,8 +54,8 @@ Do not post private server addresses, access tokens, passwords, or screenshots c
 
 ## Next steps
 
-- [BookOrbit setup](bookorbit-setup.md)
-- [Audiobookshelf setup](audiobookshelf-setup.md)
-- [Grimmory setup](grimmory-setup.md)
+- [BookOrbit on iPhone, iPad, CarPlay and Apple TV](bookorbit-setup.md)
+- [Audiobookshelf on iPhone, iPad, CarPlay and Apple TV](audiobookshelf-setup.md)
+- [Grimmory on iPhone, iPad, CarPlay and Apple TV](grimmory-setup.md)
 - [Frequently asked questions](faq.md)
 - [Troubleshooting](troubleshooting.md)

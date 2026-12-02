@@ -1,4 +1,4 @@
-# Grimmory setup
+# Grimmory on iPhone, iPad, CarPlay and Apple TV
 
 Morrow can connect to a Grimmory server using the same address and account you use with the Grimmory web interface. A compatible legacy Booklore server also works: select the **Grimmory** type for it.
 

@@ -1,4 +1,4 @@
-# BookOrbit setup
+# BookOrbit on iPhone, iPad, CarPlay and Apple TV
 
 Morrow can connect to a BookOrbit server using the server address and account credentials you already use.
 

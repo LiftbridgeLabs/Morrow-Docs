@@ -1,6 +1,6 @@
-# Listening to files on your device
+# Play your own M4B and MP3 audiobooks
 
-On iPhone and iPad, Morrow plays audiobooks stored on your device, with no server at all. They live under On This Device, alongside any servers, and work the same everywhere in the app, including CarPlay. On Android, this is in testing now and comes to everyone with the next Play release.
+On iPhone and iPad, Morrow plays audiobooks stored on your device, with no server at all. They live under On This Device, alongside any servers, and work the same everywhere in the app, including CarPlay. On Android, add On This Device in Settings, then import or link files or a whole folder.
 
 On This Device is free. It doesn't need Morrow Unlock and doesn't count toward the one server the free version includes.
 
