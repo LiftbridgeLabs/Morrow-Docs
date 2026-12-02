@@ -1,6 +1,6 @@
 # Getting started with Morrow
 
-Morrow plays audiobooks from a BookOrbit, Audiobookshelf, or Grimmory server you have access to, and on iPhone and iPad, from audiobook files on your device. It does not host or supply audiobook content.
+Morrow plays audiobooks from a BookOrbit, Audiobookshelf, or Grimmory server you have access to, and from audiobook files on your device. It does not host or supply audiobook content.
 
 ## Before you begin
 
@@ -12,7 +12,7 @@ You will need:
 Then one of:
 
 - A server: a working BookOrbit, Audiobookshelf, or Grimmory server (a compatible legacy Booklore server also works as the Grimmory type), the address you use from your device, and an account for it. Audiobookshelf also accepts an API key, BookOrbit a shared-account magic link, and Grimmory uses a username and password. No server yet? See [Don't have a server yet?](no-server.md)
-- Audiobook files on your iPhone or iPad: Morrow can import or link them under On This Device, no server needed. See [Play your own M4B and MP3 audiobooks](on-this-device.md)
+- Audiobook files on your device: Morrow can import or link them under On This Device, no server needed. See [Play your own M4B and MP3 audiobooks](on-this-device.md)
 
 ## The app at a glance
 
