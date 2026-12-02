@@ -12,7 +12,9 @@ Choose Add Audiobook Files on the Home tab, or add On This Device under Settings
 - Link a Folder plays the files where they are, in Files, iCloud Drive, or a storage app such as Google Drive, Dropbox, or Box, without copying them. Some storage apps don't allow linking; Morrow tells you, and you can import a copy instead.
 - You can also share an audiobook file to Morrow from the Files app.
 
-Morrow plays MP3, M4A, M4B, AAC and the other formats iPhone and iPad can play. Ogg and Opus files can't be imported, because iPhone and iPad can't play them; convert them to M4B or MP3 first.
+On iPhone and iPad, Morrow plays MP3, M4A, M4B, AAC and the other formats those devices can play. Ogg and Opus files can't be imported there; convert them to M4B or MP3 first.
+
+On Android, Morrow plays MP3, M4A, M4B, AAC, FLAC, WAV, Ogg and Opus.
 
 ## Fixing a book's details
 
