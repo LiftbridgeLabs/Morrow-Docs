@@ -14,7 +14,7 @@ Morrow has no accounts, analytics, ads, tracking, crash-reporting SDKs, or adver
 
 ## iCloud backup (optional, Apple only)
 
-- "Back up to iCloud" in Settings is **off by default**.
+- "Back up to iCloud" in Settings, Backup, is **off by default**.
 - When enabled, it stores your server list (server name, address, username, sign-in type, and the password or API key) as a synchronized item in your **iCloud Keychain**, which Apple end-to-end encrypts. No file appears in iCloud Drive, and Liftbridge Labs cannot read it.
 - The backup persists if you delete the app (so a reinstall can restore your setup). Turning the toggle off deletes the backup from iCloud for all devices.
 - This iCloud Keychain backup holds the server list only. The recently played list, listening history, and other cross-device state are handled separately, through your private iCloud database, as described under "Sync between your Apple devices" below.
@@ -28,7 +28,7 @@ Morrow has no accounts, analytics, ads, tracking, crash-reporting SDKs, or adver
 
 ## Sync between your Apple devices (optional)
 
-The same "Sync Servers and Up Next" setting that controls the iCloud backup above also keeps a small amount of state in step between your Apple devices, including Apple TV. iCloud Keychain alone cannot do this, because Apple TV has no access to it. This covers Apple devices only. Android does not sync between devices; it keeps the equivalent records on the phone and in its Google backup.
+"Sync Servers and Up Next" in Settings, Apple TV, is off by default. It is separate from "Back up to iCloud" above, and keeps a small amount of state in step between your Apple devices, including Apple TV. iCloud Keychain alone cannot do this, because Apple TV has no access to it. This covers Apple devices only. Android does not sync between devices; it keeps the equivalent records on the phone and in its Google backup.
 
 - This uses your **private iCloud database (CloudKit)**, in your own iCloud account. Liftbridge Labs has no access to it and receives nothing.
 - Everything Morrow stores there is written to **end-to-end encrypted fields**, so only your own devices can read it. That includes your server passwords and API keys, your server addresses and usernames, and every list described below. Apple stores it but cannot read it.
@@ -61,7 +61,7 @@ Books you add with **On This Device** can have their details filled in with **Lo
 
 ## Diagnostics and third parties
 
-- Morrow contains **no** analytics, crash-reporting, or advertising SDKs, and no third-party service receives app data, apart from the book searches described under "Looking up book details", which happen only when you ask for them. The app never transmits diagnostics on its own, automatically or in the background.
+- Morrow contains **no** analytics, crash-reporting, or advertising SDKs, and no third-party service receives app data, apart from the book searches described under "Looking up book details", which happen only when you ask for them, and the backup and sync described above, which are stored in your own iCloud or Google account. The app never transmits diagnostics on its own, automatically or in the background.
 - Apple or Google may collect standard operating-system/store diagnostics according to your device and account settings. Those platform-controlled data flows are not sent to Liftbridge Labs by Morrow.
 
 ## Diagnostics you choose to send

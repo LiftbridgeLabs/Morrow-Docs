@@ -67,7 +67,7 @@ On Audiobookshelf, removing a book from Continue Listening is saved to your serv
 
 ## What does "Back up to iCloud" do?
 
-This Apple-only option stores your server list (including passwords) in your iCloud Keychain, the same protected storage Apple uses for your saved passwords. You won't see a file in iCloud Drive. Another device signed into the same Apple Account can restore the whole setup from Settings, and the backup survives deleting the app. Android secure backup is not currently enabled.
+This Apple-only option stores your server list (including passwords) in your iCloud Keychain, the same protected storage Apple uses for your saved passwords. You won't see a file in iCloud Drive. Another device signed into the same Apple Account can restore the whole setup from Settings, and the backup survives deleting the app. On Android, your setup goes into your phone's Google backup instead; see the [privacy policy](../PRIVACY.md) for what's included.
 
 ## What syncs between my devices?
 

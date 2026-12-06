@@ -16,7 +16,7 @@ Morrow hat keine Benutzerkonten, keine Analyse, keine Werbung, kein Tracking und
 
 ## iCloud-Sicherung (optional, nur Apple)
 
-- „In iCloud sichern“ in den Einstellungen ist **standardmäßig ausgeschaltet**.
+- „In iCloud sichern“ in den Einstellungen unter „Sicherung“ ist **standardmäßig ausgeschaltet**.
 - Wenn du es einschaltest, wird deine Serverliste (Servername, Adresse, Benutzername, Anmeldeart und das Passwort oder der API-Schlüssel) als synchronisiertes Objekt in deinem **iCloud-Schlüsselbund** gespeichert, den Apple Ende-zu-Ende verschlüsselt. In iCloud Drive erscheint keine Datei, und Liftbridge Labs kann die Sicherung nicht lesen.
 - Die Sicherung bleibt erhalten, wenn du die App löschst, damit eine Neuinstallation deine Einrichtung wiederherstellen kann. Schaltest du die Option aus, wird die Sicherung für alle Geräte aus iCloud gelöscht.
 - Diese Sicherung im iCloud-Schlüsselbund enthält nur die Serverliste. Die Liste der zuletzt gespielten Titel, der Hörverlauf und anderer geräteübergreifender Zustand werden getrennt davon über deine private iCloud-Datenbank behandelt, wie unten unter „Synchronisierung zwischen deinen Apple-Geräten“ beschrieben.
@@ -30,7 +30,7 @@ Morrow hat keine Benutzerkonten, keine Analyse, keine Werbung, kein Tracking und
 
 ## Synchronisierung zwischen deinen Apple-Geräten (optional)
 
-Dieselbe Einstellung „Server und ‚Als Nächstes‘ synchronisieren“, die die iCloud-Sicherung oben steuert, hält auch einen kleinen Teil des Zustands zwischen deinen Apple-Geräten gleich, einschließlich Apple TV. Der iCloud-Schlüsselbund allein kann das nicht, weil Apple TV keinen Zugriff darauf hat. Das betrifft nur Apple-Geräte. Android synchronisiert nicht zwischen Geräten; es behält die entsprechenden Einträge auf dem Telefon und in seinem Google-Backup.
+„Server und ‚Als Nächstes‘ synchronisieren“ in den Einstellungen unter „Apple TV“ ist standardmäßig ausgeschaltet. Die Einstellung ist von „In iCloud sichern“ oben getrennt und hält einen kleinen Teil des Zustands zwischen deinen Apple-Geräten gleich, einschließlich Apple TV. Der iCloud-Schlüsselbund allein kann das nicht, weil Apple TV keinen Zugriff darauf hat. Das betrifft nur Apple-Geräte. Android synchronisiert nicht zwischen Geräten; es behält die entsprechenden Einträge auf dem Telefon und in seinem Google-Backup.
 
 - Dafür wird deine **private iCloud-Datenbank (CloudKit)** in deinem eigenen iCloud-Account verwendet. Liftbridge Labs hat keinen Zugriff darauf und erhält nichts.
 - Alles, was Morrow dort speichert, steht in **Ende-zu-Ende verschlüsselten Feldern**, sodass nur deine eigenen Geräte es lesen können. Das umfasst deine Server-Passwörter und API-Schlüssel, deine Serveradressen und Benutzernamen und jede unten beschriebene Liste. Apple speichert die Daten, kann sie aber nicht lesen.
@@ -63,7 +63,7 @@ Für Bücher, die du mit **Auf diesem Gerät** hinzufügst, kannst du mit **Deta
 
 ## Diagnose und Dritte
 
-- Morrow enthält **keine** SDKs für Analyse, Absturzberichte oder Werbung, und kein Drittanbieter erhält Daten aus der App, abgesehen von den unter „Buchdetails nachschlagen“ beschriebenen Buchsuchen, die nur auf deinen Wunsch stattfinden. Die App sendet von sich aus nie Diagnosedaten, weder automatisch noch im Hintergrund.
+- Morrow enthält **keine** SDKs für Analyse, Absturzberichte oder Werbung, und kein Drittanbieter erhält Daten aus der App, abgesehen von den unter „Buchdetails nachschlagen“ beschriebenen Buchsuchen, die nur auf deinen Wunsch stattfinden, und der oben beschriebenen Sicherung und Synchronisierung, die in deinem eigenen iCloud- oder Google-Konto gespeichert werden. Die App sendet von sich aus nie Diagnosedaten, weder automatisch noch im Hintergrund.
 - Apple oder Google können je nach Einstellungen deines Geräts und Accounts übliche Diagnosedaten des Betriebssystems oder Stores erfassen. Diese von der Plattform gesteuerten Datenflüsse werden von Morrow nicht an Liftbridge Labs gesendet.
 
 ## Diagnosedaten, die du selbst sendest
