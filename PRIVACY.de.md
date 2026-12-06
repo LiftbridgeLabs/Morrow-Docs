@@ -2,7 +2,7 @@
 
 Morrow verbindet dein Gerät direkt mit Hörbuch-Servern, die du selbst auswählst und betreibst. Diese Seite beschreibt genau, was die App speichert und wo, auf Grundlage der aktuellen Umsetzung, und stimmt mit der offiziellen Datenschutzerklärung im App Store überein.
 
-Dies ist eine Übersetzung der [englischen Fassung](https://morrowplayer.com/privacy). Bei Abweichungen gilt die englische Fassung.
+Dies ist eine Übersetzung der [englischen Fassung](https://liftbridgelabs.app/products/morrow/privacy). Bei Abweichungen gilt die englische Fassung.
 
 ## Kurz gesagt
 

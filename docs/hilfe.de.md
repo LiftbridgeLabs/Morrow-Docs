@@ -81,4 +81,4 @@ Am einfachsten per E-Mail an **support@liftbridgelabs.app**, gern mit einer Diag
 
 ## Datenschutz
 
-Die [Datenschutzerklärung auf Deutsch](https://morrowplayer.com/privacy/de).
+Die [Datenschutzerklärung auf Deutsch](https://liftbridgelabs.app/products/morrow/privacy/de).
