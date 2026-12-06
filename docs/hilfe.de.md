@@ -4,10 +4,10 @@ Die App gibt es auf Deutsch. Die ausführlichen Anleitungen sind derzeit auf Eng
 
 ## Anleitungen (Englisch)
 
-- [Getting started](https://liftbridgelabs.app/products/morrow/docs/getting-started): Morrow installieren und den ersten Server hinzufügen
-- [BookOrbit on iPhone, iPad, CarPlay and Apple TV](https://liftbridgelabs.app/products/morrow/docs/bookorbit-setup), [Audiobookshelf on iPhone, iPad, CarPlay and Apple TV](https://liftbridgelabs.app/products/morrow/docs/audiobookshelf-setup), [Grimmory on iPhone, iPad, CarPlay and Apple TV](https://liftbridgelabs.app/products/morrow/docs/grimmory-setup): die Einrichtung für deinen Server
-- [Troubleshooting](https://liftbridgelabs.app/products/morrow/docs/troubleshooting): wenn eine Verbindung, Wiedergabe oder ein Download nicht klappt
-- [FAQ](https://liftbridgelabs.app/products/morrow/docs/faq): alle Fragen und Antworten
+- [Getting started](https://morrowplayer.com/docs/getting-started): Morrow installieren und den ersten Server hinzufügen
+- [BookOrbit on iPhone, iPad, CarPlay and Apple TV](https://morrowplayer.com/docs/bookorbit-setup), [Audiobookshelf on iPhone, iPad, CarPlay and Apple TV](https://morrowplayer.com/docs/audiobookshelf-setup), [Grimmory on iPhone, iPad, CarPlay and Apple TV](https://morrowplayer.com/docs/grimmory-setup): die Einrichtung für deinen Server
+- [Troubleshooting](https://morrowplayer.com/docs/troubleshooting): wenn eine Verbindung, Wiedergabe oder ein Download nicht klappt
+- [FAQ](https://morrowplayer.com/docs/faq): alle Fragen und Antworten
 - [Server compatibility](https://morrowplayer.com/docs/server-compatibility): was jedes Server-Update an Morrow ändert
 
 ## Häufige Fragen
@@ -81,4 +81,4 @@ Am einfachsten per E-Mail an **support@liftbridgelabs.app**, gern mit einer Diag
 
 ## Datenschutz
 
-Die [Datenschutzerklärung auf Deutsch](https://liftbridgelabs.app/products/morrow/privacy/de).
+Die [Datenschutzerklärung auf Deutsch](https://morrowplayer.com/privacy/de).
