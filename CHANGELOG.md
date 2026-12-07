@@ -10,6 +10,25 @@ Released on Google Play November 19, 2026.
 - Scope rows show how many books they hold
 - With Rewind after pause on, a book interrupted by a navigation prompt or a notification picks up a few seconds back
 
+## 1.7 (Apple TV)
+
+Not released yet.
+
+### Playing
+
+- Move through a book from Now Playing. Put focus on the progress bar and press the clickpad for a marker, swipe to move it or hold Left or Right to run it, then press again to play from there. Back cancels. With Chapter chosen, the marker stays inside the chapter
+- Sleep Timer offers End of chapter again for books on BookOrbit 3.6 and later
+- End of chapter in a book's last chapter stops at the end of the book. The next book in Up Next no longer starts
+- Play/Pause on the remote starts a paused book again. Before, it could only pause
+- Now Playing dims after two minutes without the remote, to protect OLED screens: the screen goes dark and a small card with the cover, title and time left moves slowly around it. Any press or touch of the remote brings it back. The Apple TV's own screen saver still starts when it's set to
+
+### Home and connection
+
+- When the server can't be reached, Home, Library and Podcasts have a Retry button, and Morrow tries again by itself when you come back to the app
+- Continue Listening keeps its books when a refresh fails
+- On BookOrbit, Home shelves and search use the same requests as BookOrbit's own website
+- Listening on two devices on the same day adds up in Stats
+
 ## 1.6 (Apple TV)
 
 Released November 18, 2026.
