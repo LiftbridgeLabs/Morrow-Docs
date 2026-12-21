@@ -2,6 +2,25 @@
 
 Morrow for iPhone, iPad, and Apple TV is live on the App Store, and iPhone and iPad builds are also in TestFlight. The Android app is live on Google Play. Version-numbered notes for each public release are below, followed by a summary of everything the current builds do.
 
+## 1.15 (iPhone and iPad)
+
+Released December 19, 2026.
+
+### CarPlay
+
+- New settings under Settings > CarPlay
+- Start Playing: your current book starts when CarPlay connects
+- Open To: choose the tab CarPlay opens on
+- Library: sort by title, author or recently added, and hide finished books
+- Shelves: pick and reorder the Home shelves shown in the car
+- Switch Server is now the first row on CarPlay's Home and Library
+
+### Everything else
+
+- Sleep Timer offers End of chapter again on BookOrbit 3.6 and later
+- Statistics add up when you listen on two devices the same day
+- When your server can't be reached, Home has a Retry button and Morrow tries again by itself
+
 ## 1.7 (Apple TV)
 
 Released December 7, 2026.
