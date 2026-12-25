@@ -83,7 +83,7 @@ The Apple-side sync is controlled by the "Sync Servers and Up Next" setting and 
 
 ## Does Morrow support CarPlay or Android Auto?
 
-Yes. CarPlay provides Home, Collections, a full A-Z Library browse, Offline downloads, server switching, and native Now Playing controls. Android Auto/AAOS provides the equivalent Home, Collections, Library, Offline, Up Next, server-switching, and host-owned Now Playing experience.
+Yes. CarPlay provides Home, Collections, a full A-Z Library browse, Offline downloads, server switching, and native Now Playing controls. On your iPhone, Settings > CarPlay sets whether your current book starts when CarPlay connects, which tab opens first, how the Library is sorted, and which Home shelves show in the car. Android Auto/AAOS provides the equivalent Home, Collections, Library, Offline, Up Next, server-switching, and host-owned Now Playing experience.
 
 ## Does Morrow have a Home Screen widget?
 

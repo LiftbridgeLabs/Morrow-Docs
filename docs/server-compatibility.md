@@ -6,6 +6,15 @@ If something is marked as affected on a server version you're about to install, 
 
 ## BookOrbit
 
+### BookOrbit 3.13.0
+
+Released December 16, 2026. [BookOrbit's release notes](https://github.com/bookorbit/bookorbit/releases/tag/v3.13.0)
+
+BookOrbit 3.13.0 rebuilt its library statistics, and the totals Morrow read from the server moved.
+
+- Statistics, the section under your server's name: the Authors, Series and Top author rows are missing on 3.13.0. With no library picked, Books and Library size are missing too. The fix is on the way for iPhone, iPad, Apple TV and Android. Morrow's own listening stats, counted on your devices, aren't affected.
+- Listening, progress sync, bookmarks, downloads, your library and search: work as before.
+
 ### BookOrbit 3.7.0
 
 Released November 8, 2026. [BookOrbit's release notes](https://github.com/bookorbit/bookorbit/releases/tag/v3.7.0)
@@ -13,8 +22,8 @@ Released November 8, 2026. [BookOrbit's release notes](https://github.com/bookor
 BookOrbit 3.7.0 limits some server features to BookOrbit's own iPhone app. It uses App Attest, an Apple feature that lets a server check a request really comes from a particular app, and BookOrbit accepts that check only from its own app. There's no server setting to allow other apps.
 
 - Listening, progress sync, bookmarks, downloads, your library, search and Continue Listening: work as before.
-- Smart scopes, in Collections and in CarPlay: Morrow 1.13.1 for iPhone and iPad loads them on 3.7.0, and a scope with more than 50 books now shows every book. Earlier versions can't load them. The Android fix is on the way.
-- BookOrbit's streak in Statistics, the "Streak on this server" and "Longest streak" lines under your server's name: back in Morrow 1.14 for iPhone and iPad. Earlier versions, and the Apple TV until its next update, don't show them on 3.7.0. Morrow's own listening stats, counted on your devices, aren't affected.
+- Smart scopes, in Collections and in CarPlay: Morrow 1.13.1 for iPhone and iPad loads them on 3.7.0, and a scope with more than 50 books now shows every book. On Android, build 31 does the same. Earlier versions can't load them.
+- BookOrbit's streak in Statistics, the "Streak on this server" and "Longest streak" lines under your server's name: back in Morrow 1.14 for iPhone and iPad, 1.5 for Apple TV and build 31 for Android. Earlier versions don't show them on 3.7.0. Morrow's own listening stats, counted on your devices, aren't affected.
 - Merged books: 3.7.0 can merge duplicate copies of a book into one. Listening on a merged copy keeps working, and its progress saves to the book it was merged into. Morrow doesn't follow a merge everywhere yet: a downloaded copy can show as no longer on your server, and a merged copy drops out of Up Next. A fix is planned.
 
 ## Audiobookshelf and Grimmory

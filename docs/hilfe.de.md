@@ -54,7 +54,7 @@ Deinen Hörverlauf von vor Morrow 1.10.1 kannst du nachträglich senden: Öffne 
 
 ### Unterstützt Morrow CarPlay?
 
-Ja: Home, Sammlungen, die ganze Bibliothek von A bis Z, Offline-Downloads, Serverwechsel und die Steuerung unter „Jetzt läuft“.
+Ja: Home, Sammlungen, die ganze Bibliothek von A bis Z, Offline-Downloads, Serverwechsel und die Steuerung unter „Jetzt läuft“. Unter **Einstellungen > CarPlay** legst du auf dem iPhone fest, ob dein aktuelles Buch beim Verbinden startet, welcher Tab zuerst erscheint, wie die Bibliothek sortiert ist und welche Regale im Auto zu sehen sind.
 
 ### Mein Server liegt hinter Cloudflare oder einem anderen Proxy, der einen Header verlangt
 
@@ -68,11 +68,13 @@ Ja, sofern dein Server sicher von deinem Gerät aus erreichbar ist. Empfohlen is
 
 Ein Server-Update kann ändern, was Apps dürfen. Was jedes Update für Morrow bedeutet, steht laufend aktualisiert auf Englisch unter [Server compatibility](https://morrowplayer.com/docs/server-compatibility). Wenn dort etwas für eine Serverversion als betroffen steht, kannst du mit dem Update deines Servers warten, bis das passende Morrow-Update da ist.
 
+Das Wichtigste zu BookOrbit 3.13.0 (erschienen am 16. Dezember 2026): In der Statistik fehlen unter dem Namen deines Servers die Zeilen „Autoren“, „Reihen“ und „Top-Autor“. Die Lösung für iPhone, iPad, Apple TV und Android ist unterwegs. Wiedergabe, Fortschritt, Lesezeichen, Downloads, deine Bibliothek und Morrows eigene Hörstatistik sind nicht betroffen.
+
 Das Wichtigste zu BookOrbit 3.7.0 (erschienen am 8. November 2026): Diese Version erlaubt einige Serverfunktionen nur noch BookOrbits eigener iPhone-App. Dafür nutzt BookOrbit App Attest, eine Apple-Funktion, mit der ein Server prüfen kann, ob eine Anfrage wirklich von einer bestimmten App kommt. BookOrbit akzeptiert diese Prüfung nur von der eigenen App, und keine Servereinstellung lässt andere Apps zu.
 
 - Wiedergabe, Fortschritt, Lesezeichen, Downloads, deine Bibliothek, die Suche und Weiterhören funktionieren wie bisher.
-- Smart Scopes, in den Sammlungen und in CarPlay: Morrow 1.13.1 für iPhone und iPad lädt sie mit 3.7.0, und ein Scope mit mehr als 50 Büchern zeigt jetzt alle. Ältere Versionen können sie nicht laden. Die Lösung für Android ist unterwegs.
-- BookOrbits Serie in der Statistik, also die Zeilen „Serie auf diesem Server“ und „Längste Serie“ unter dem Namen deines Servers: sind mit Morrow 1.14 für iPhone und iPad wieder da. Ältere Versionen und Apple TV bis zum nächsten Update zeigen sie mit 3.7.0 nicht. Morrows eigene Hörstatistik, die auf deinen Geräten gezählt wird, ist nicht betroffen.
+- Smart Scopes, in den Sammlungen und in CarPlay: Morrow 1.13.1 für iPhone und iPad lädt sie mit 3.7.0, und ein Scope mit mehr als 50 Büchern zeigt jetzt alle. Auf Android gilt das ab Build 31. Ältere Versionen können sie nicht laden.
+- BookOrbits Serie in der Statistik, also die Zeilen „Serie auf diesem Server“ und „Längste Serie“ unter dem Namen deines Servers: sind mit Morrow 1.14 für iPhone und iPad, 1.5 für Apple TV und Build 31 für Android wieder da. Ältere Versionen zeigen sie mit 3.7.0 nicht. Morrows eigene Hörstatistik, die auf deinen Geräten gezählt wird, ist nicht betroffen.
 - Zusammengeführte Bücher: Mit 3.7.0 lassen sich doppelte Exemplare eines Buchs zu einem zusammenführen. Ein zusammengeführtes Exemplar spielt weiter, und sein Fortschritt landet beim Buch, in das es zusammengeführt wurde. Noch folgt Morrow der Zusammenführung nicht überall: Ein geladenes Exemplar kann als „nicht mehr auf deinem Server“ erscheinen, und ein zusammengeführtes Exemplar verschwindet aus „Als Nächstes“. Eine Lösung ist geplant.
 
 ### Wo melde ich einen Fehler?
