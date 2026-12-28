@@ -68,7 +68,7 @@ Ja, sofern dein Server sicher von deinem Gerät aus erreichbar ist. Empfohlen is
 
 Ein Server-Update kann ändern, was Apps dürfen. Was jedes Update für Morrow bedeutet, steht laufend aktualisiert auf Englisch unter [Server compatibility](https://morrowplayer.com/docs/server-compatibility). Wenn dort etwas für eine Serverversion als betroffen steht, kannst du mit dem Update deines Servers warten, bis das passende Morrow-Update da ist.
 
-Das Wichtigste zu BookOrbit 3.13.0 (erschienen am 16. Dezember 2026): In der Statistik fehlen unter dem Namen deines Servers die Zeilen „Autoren“, „Reihen“ und „Top-Autor“. Die Lösung für iPhone, iPad, Apple TV und Android ist unterwegs. Wiedergabe, Fortschritt, Lesezeichen, Downloads, deine Bibliothek und Morrows eigene Hörstatistik sind nicht betroffen.
+Das Wichtigste zu BookOrbit 3.13.0 (erschienen am 16. Dezember 2026): Morrow 1.15.1 für iPhone und iPad zeigt in der Statistik unter dem Namen deines Servers wieder alle Zeilen. In älteren Versionen fehlen dort „Autoren“, „Reihen“ und „Top-Autor“. Die Lösung für Apple TV und Android ist unterwegs. Wiedergabe, Fortschritt, Lesezeichen, Downloads, deine Bibliothek und Morrows eigene Hörstatistik sind nicht betroffen.
 
 Das Wichtigste zu BookOrbit 3.7.0 (erschienen am 8. November 2026): Diese Version erlaubt einige Serverfunktionen nur noch BookOrbits eigener iPhone-App. Dafür nutzt BookOrbit App Attest, eine Apple-Funktion, mit der ein Server prüfen kann, ob eine Anfrage wirklich von einer bestimmten App kommt. BookOrbit akzeptiert diese Prüfung nur von der eigenen App, und keine Servereinstellung lässt andere Apps zu.
 

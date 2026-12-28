@@ -12,7 +12,7 @@ Released December 16, 2026. [BookOrbit's release notes](https://github.com/booko
 
 BookOrbit 3.13.0 rebuilt its library statistics, and the totals Morrow read from the server moved.
 
-- Statistics, the section under your server's name: the Authors, Series and Top author rows are missing on 3.13.0. With no library picked, Books and Library size are missing too. The fix is on the way for iPhone, iPad, Apple TV and Android. Morrow's own listening stats, counted on your devices, aren't affected.
+- Statistics, the section under your server's name: Morrow 1.15.1 for iPhone and iPad shows every row again on 3.13.0, with Authors, Series and Top author counted for the library you've picked. In earlier versions those three rows are missing, and with no library picked, Books and Library size are missing too. The fix is on the way for Apple TV and Android. Morrow's own listening stats, counted on your devices, aren't affected.
 - Listening, progress sync, bookmarks, downloads, your library and search: work as before.
 
 ### BookOrbit 3.7.0

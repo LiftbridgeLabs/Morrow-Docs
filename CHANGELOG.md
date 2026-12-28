@@ -2,6 +2,13 @@
 
 Morrow for iPhone, iPad, and Apple TV is live on the App Store, and iPhone and iPad builds are also in TestFlight. The Android app is live on Google Play. Version-numbered notes for each public release are below, followed by a summary of everything the current builds do.
 
+## 1.15.1 (iPhone and iPad)
+
+Released December 27, 2026.
+
+- On BookOrbit 3.13.0 and later, Statistics shows Authors, Series and Top author again, counted for the library you've picked
+- Statistics shows which account each server section belongs to, for when you have two accounts on one server
+
 ## 1.15 (iPhone and iPad)
 
 Released December 19, 2026.
